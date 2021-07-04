@@ -28,8 +28,9 @@ In this class, we are going to learn the following
 |2.|Jyoti|67|75|
 |3.|Rohan|65|88|
 
-## How to upload image
-![fairy](https://github.com/guddi1994/charulata)
+## How to upload the image
+
+![pink fairy](https://github.com/guddi1994/charulata/blob/main/munia.jpg)
 
 ## How to create link
 
