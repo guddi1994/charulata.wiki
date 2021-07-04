@@ -1,3 +1,13 @@
+# Table of content
+
+[Markdown practice](#Markdown-practice)
+
+[How to create a table in markdown](#How-to-create-a-table-in-markdown)
+ 
+
+
+
+
 # Markdown practice 
 In this class, we are going to learn the following
 
@@ -10,7 +20,7 @@ In this class, we are going to learn the following
 **Table of content**
 
 
-## How to create a table in markdown
+# How to create a table in markdown
 
 |S.NO|Name|Batch|Marks|
 ---|---|---|---|
@@ -19,4 +29,12 @@ In this class, we are going to learn the following
 |3.|Rohan|65|88|
 
 ## How to upload image
+![fairy](https://github.com/guddi1994/charulata)
+
+## How to create link
+
+
+## Contact Us
+
+
 
